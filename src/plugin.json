@@ -1,0 +1,36 @@
+{
+  "name": "copy-file-content",
+  "description": "复制文件文本内容",
+  "version": "1.0.0",
+  "main": "index.html",
+  "logo": "logo.png",
+  "preload": "preload.js",
+  "features": [
+    {
+      "code": "copy-file-content",
+      "explain": "直接复制文件文本内容",
+      "cmds": [
+        {
+          "type": "files",
+          "label": "复制文件内容",
+          "fileType": "file",
+          "minLength": 1,
+          "maxLength": 1
+        }
+      ]
+    },
+    {
+      "code": "view-file-content",
+      "explain": "查看文件文本内容",
+      "cmds": [
+        {
+          "type": "files",
+          "label": "查看文件内容",
+          "fileType": "file",
+          "minLength": 1,
+          "maxLength": 1
+        }
+      ]
+    }
+  ]
+}
